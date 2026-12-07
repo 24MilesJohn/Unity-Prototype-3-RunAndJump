@@ -1,0 +1,11 @@
+/*
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/.gitignore
+!/README.md
+.DS_Store
+*.keystore
+*.p12
+*.pem
+.env*
